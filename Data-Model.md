@@ -1,5 +1,3 @@
-# Data Model
-
 LendScope uses three tables. `customers` is the hub; `loans` and `card_transactions` both reference it.
 
 ```mermaid
