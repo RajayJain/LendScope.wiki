@@ -1,5 +1,3 @@
-# Getting Started
-
 This page walks you through setting up LendScope locally: Python environment, PostgreSQL reporting layer, and the notebook.
 
 ## Prerequisites
